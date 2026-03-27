@@ -2,7 +2,7 @@
 [issues]: https://github.com/technote-space/laravel-search-helper/issues
 [fork]: https://github.com/technote-space/laravel-search-helper/fork
 [pr]: https://github.com/technote-space/laravel-search-helper/compare
-[phpcs]: https://github.com/squizlabs/PHP_CodeSniffer/wiki/Usage
+[phpcs]: https://github.com/PHPCSStandards/PHP_CodeSniffer/wiki/Usage
 [phpmd]: https://phpmd.org/documentation/index.html
 [phpunit]: https://phpunit.de/
 [code-of-conduct]: CODE_OF_CONDUCT.md
